@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>TechNews - Acessibilidade Visual</title>
+
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 20px;
+            margin-right: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>BarbieNews</h1>
+
+    <p>
+        Bem-vindo ao BarbieNews! Aqui você encontra as últimas novidades
+        sobre bolsas, sapatos e tendências do mundo da moda.
+    </p>
+
+    <button onclick="ativarModoDark()">Modo Dark</button>
+    <button onclick="ativarModoLight()">Modo Light</button>
+
+    <script>
+        function ativarModoDark() {
+            document.body.style.backgroundColor = "#FD3DB5";
+            document.body.style.color = "#f5f5f5";
+        }
+
+        function ativarModoLight() {
+            document.body.style.backgroundColor = "#ffffff";
+            document.body.style.color = "#FF8DA1";
+        }
+    </script>
+</body>
+</html>
